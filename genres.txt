@@ -1,0 +1,119 @@
+# Picard Genre Whitelist
+# Save this file and point the Last.fm plugin at it via:
+# Options → Plugins → Last.fm → Genre whitelist file
+# Lines starting with # are comments and are ignored.
+
+# --- Core Rock ---
+Rock
+Classic Rock
+Hard Rock
+Indie Rock
+Alternative Rock
+Progressive Rock
+Psychedelic Rock
+Punk
+Post-Punk
+Emo
+Grunge
+Garage Rock
+Surf Rock
+Glam Rock
+
+# --- Metal ---
+Metal
+Heavy Metal
+Thrash Metal
+Death Metal
+Black Metal
+Doom Metal
+Power Metal
+Nu-Metal
+
+# --- Pop ---
+Pop
+Indie Pop
+Synth-Pop
+Dream Pop
+Chamber Pop
+Art Pop
+K-Pop
+Dance-Pop
+
+# --- Electronic ---
+Electronic
+Ambient
+Techno
+House
+Trance
+Drum and Bass
+Dubstep
+IDM
+Electro
+Trip-Hop
+Downtempo
+Chillout
+
+# --- Hip-Hop & R&B ---
+Hip-Hop
+Rap
+Trap
+Grime
+R&B
+Soul
+Neo-Soul
+Funk
+
+# --- Jazz ---
+Jazz
+Bebop
+Fusion
+Smooth Jazz
+Free Jazz
+Swing
+Big Band
+
+# --- Blues ---
+Blues
+Delta Blues
+Chicago Blues
+Electric Blues
+
+# --- Folk & Country ---
+Folk
+Indie Folk
+Folk Rock
+Country
+Americana
+Bluegrass
+Singer-Songwriter
+
+# --- Classical & Orchestral ---
+Classical
+Orchestral
+Opera
+Chamber Music
+Baroque
+Romantic
+Contemporary Classical
+Soundtrack
+Score
+
+# --- World & Reggae ---
+Reggae
+Ska
+Dub
+Latin
+Bossa Nova
+Afrobeat
+World Music
+
+# --- Gospel & Spiritual ---
+Gospel
+Gospel
+Spiritual
+
+# --- Spoken Word & Other ---
+Spoken Word
+Comedy
+Podcast
+Audiobook
